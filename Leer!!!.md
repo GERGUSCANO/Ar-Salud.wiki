@@ -1,0 +1,2 @@
+Hola!!! para ir comenzando con las actividades y para ir practicando realizaran un html de presentacion de cada uno tipo portafolios donde ingresaran todos los datos de interes. dicha Html, usaran la mayoria de las etiqueras, sera personalizada con una Css. 
+El html creado se guardara solamente en la rama integrantes no en main, advertencia toda html que sea mergeada a main sera eliminada
