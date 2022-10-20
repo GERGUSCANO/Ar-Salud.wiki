@@ -1,1 +1,0 @@
-Se realizaron reuniones con el equipo de front para diagramar y presentar a nuestros compañeros las distintas maquetas planificadas.
