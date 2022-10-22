@@ -17,7 +17,7 @@ PRODUCT BACKLOG    SIS-I "Ar-Salud"
 >                    U013                | USUARIO   AVANZADO      | Modificar   los valores de la cuenta
 >                    U014                | USUARIO   AVANZADO      | Realizar   busquedas en el SIS-I
 >                    U015                | USUARIO   AVANZADO      | Realizar   Registros de los Usuarios Regulares (H.C)
->                    U016                | USUARIO   AVANZADO      | Modificar   los valores de la cuenta (U013)
+>                    U016                | USUARIO   AVANZADO      | Modificar   los valores de la cuenta (U015)
 >                    U017                | USUARIO   AVANZADO      | Acceder   a un sistema de notificacion por deribaciones de urgencia
 >                    U018                | USUARIO   AVANZADO      | Registro   de C.M donde se empleara al profesional
 >                    U019                | ADMINISTRADORES         | Registrarse   en la Sistema
