@@ -13,6 +13,9 @@ Trabajo en el área de la informática y realice en los últimos años algunos c
 #ivan
 
 #Douglas
+Soy Douglas Adegmar Pereira Dias, tengo 31 años, brasileño, vivo en cordoba capital desde 2012. Empece con programacion en 2021 de manera autodidacta con python y haciendo algunos bootcamps. Este año me anote en Tecnicatura en Programacion en el Instituto Superior Politecnico de Cordoba para seguir sumando y aprimorando mis conocimientos.
+No trabajo todavia en el area IT pero sigo preparandome para luego estar dando mi primer paso en el mundo de la programacion.
+
 
 #Sofi
 
