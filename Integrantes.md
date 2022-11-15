@@ -9,6 +9,7 @@ Trabajo en el área de la informática y realice en los últimos años algunos c
 #Debo
 
 #Dai
+Mi nombre es Daiana Zabala, tengo 21 años, soy de Buenos Aires. Empecé en el mundo de la informática en "CRC Computación", donde aprendí a manejar diferentes programas. Luego comencé a estudiar Ingeniería Informática y Licenciatura en Sistemas en la UNNOBA, donde me encuentro cursando actualmente. El primer lenguaje de programación que vi fue Python. Luego hice varios cursos de programación para aprender HTML, CSS, Javascript, Java, Ruby y profundizar en Phyton. Me encuentro buscando trabajo en el área.
 
 #ivan
 
