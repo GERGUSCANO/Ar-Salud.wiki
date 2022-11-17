@@ -6,7 +6,10 @@ Trabajo en el área de la informática y realice en los últimos años algunos c
 
 #Ari
 
-#Debo
+#Debo  
+Mi nombre es Débora Pereyra, tengo 31 años, soy de Rancul-La Pampa, hace 11 años vivo en Córdoba capital.
+En el año: 2021 Comencé a capacitarme en programación, realizando cursos.
+Actualmente estoy realizando la Tecnicatura en Desarrollo Web y Aplicaciones Digitales en: ISPC – Instituto Superior Politécnico Córdoba 
 
 #Dai
 Mi nombre es Daiana Zabala, tengo 21 años, soy de Buenos Aires. Empecé en el mundo de la informática en "CRC Computación", donde aprendí a manejar diferentes programas. Luego comencé a estudiar Ingeniería Informática y Licenciatura en Sistemas en la UNNOBA, donde me encuentro cursando actualmente. El primer lenguaje de programación que vi fue Python. Luego hice varios cursos de programación para aprender HTML, CSS, Javascript, Java, Ruby y profundizar en Phyton. Me encuentro buscando trabajo en el área.
