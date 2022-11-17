@@ -1,0 +1,2 @@
+Todos los miércoles, religiosamente, nos juntamos el equipo entero para debatir el futuro, presente y mejoras del proyecto. 
+Así mismo, los días jueves por la mañana realizábamos ceremonias los integrantes del equipo back end para trabajar en los desafíos planteados, en cuanto los días martes, tenían un encuentro los integrantes del equipo front end para solucionar y crear lo requerido para nuestra aplicación.
